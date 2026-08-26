@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Montes roster. One name, carried together.">
+  <title>MONTES | The Roster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="weather" id="weather" aria-hidden="true"></div>
+  <div class="site-cursor" id="siteCursor" aria-hidden="true"><span></span></div>
+  <div class="intro" id="intro">
+    <div class="intro__grain"></div>
+    <h1>MONTES</h1>
+    <button class="enter-button" id="enterButton" type="button">Enter <span>↗</span></button>
+    <p class="intro__foot">Est. 2026 <span>•</span> All who carry the name belong</p>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#roster" aria-label="Montes roster">MONTES<span>®</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#ryys-wife">/ryy's-wife</a>
+      <a href="#godfathers">/godfathers</a>
+      <a href="#founders">/founders</a>
+      <a href="#respected">/respected</a>
+      <a href="#expensive">/expensive</a>
+    </nav>
+    <button class="music-button" id="musicButton" type="button" aria-pressed="false" title="Toggle background music">♫ <span>sound off</span></button>
+  </header>
+
+  <audio id="backgroundMusic" src="background-music.mp3" autoplay loop preload="auto"></audio>
+
+  <main>
+    <div class="roster-intro">
+      <span>THE ROSTER</span>
+      <span>Four houses / one crest</span>
+    </div>
+    <div id="roster"></div>
+
+    <section class="about" id="about">
+      <p class="eyebrow">The name is a promise</p>
+      <blockquote>“The Montes name isn't given, it's carried. Every person here holds a piece of it in how we show up, how we back each other, and how we're remembered.”</blockquote>
+      <p class="signature">— The Montes</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 MONTES</span>
+    <span>All who carry the name belong.</span>
+    <a href="#roster">Back to roster ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
